@@ -74,7 +74,7 @@ node.js 버전 통일을 위해 버전을 프로젝트별로 자동으로 전환
 
 # 📚 문서 찾아보기
 
-- [프론트엔드 개발 가이드](https://github.com/dnd-side-project/dnd-13th-8-frontend/wiki/FE-%EA%B0%9C%EB%B0%9C-%EA%B0%80%EC%9D%B4%EB%93%9C)
+### 📑 [프론트엔드 개발 가이드](https://github.com/dnd-side-project/dnd-13th-8-frontend/wiki/FE-%EA%B0%9C%EB%B0%9C-%EA%B0%80%EC%9D%B4%EB%93%9C)
 
 <br />
 
