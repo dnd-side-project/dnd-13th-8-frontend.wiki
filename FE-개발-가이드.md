@@ -4,7 +4,7 @@
 
 # ✍️ 코드 컨벤션
 
-- **Prettier + ESLint 설정**으로 코드 포맷팅 및 스타일 일관성을 유지합니다.
+**Prettier + ESLint 설정**으로 코드 포맷팅 및 스타일 일관성을 유지합니다.
 
 <br />
 
@@ -60,19 +60,18 @@
 
 ### 커밋 메세지 규칙
 
-- `type: 작업내용 (#issue-number)`
+`type: 작업내용 (#issue-number)`
 
-  | 타입 | 설명 |
-  | --- | --- |
-  | feat | 기능 추가 |
-  | fix | 버그 수정 |
-  | chore | 빌드 설정 변경, 패키지 설치, CI/CD 설정 등 |
-  | style | 코드 포맷팅 등 코드 의미에 영향이 없는 변경 사항 |
-  | refactor | 기능 변경 없이 코드 내부 구조, 설계, 성능 개선 |
-  | docs | README, 주석, 문서 파일 수정 |
-  | revert | 이전 커밋으로 복구 |
-  | test | 테스트 코드 추가 및 수정 |
-
+| 타입 | 설명 |
+| --- | --- |
+| feat | 기능 추가 |
+| fix | 버그 수정 |
+| chore | 빌드 설정 변경, 패키지 설치, CI/CD 설정 등 |
+| style | 코드 포맷팅 등 코드 의미에 영향이 없는 변경 사항 |
+| refactor | 기능 변경 없이 코드 내부 구조, 설계, 성능 개선 |
+| docs | README, 주석, 문서 파일 수정 |
+| revert | 이전 커밋으로 복구 |
+| test | 테스트 코드 추가 및 수정 |
 
 ### 커밋 메세지 자동화
 
@@ -90,12 +89,12 @@
 
 # 🌱 브랜치 전략
 
-### [Github Flow](https://inpa.tistory.com/entry/GIT-%E2%9A%A1%EF%B8%8F-github-flow-git-flow-%F0%9F%93%88-%EB%B8%8C%EB%9E%9C%EC%B9%98-%EC%A0%84%EB%9E%B5#github-flow_%EC%A0%84%EB%9E%B5) 기반 브랜치 생성
+[Github Flow](https://inpa.tistory.com/entry/GIT-%E2%9A%A1%EF%B8%8F-github-flow-git-flow-%F0%9F%93%88-%EB%B8%8C%EB%9E%9C%EC%B9%98-%EC%A0%84%EB%9E%B5#github-flow_%EC%A0%84%EB%9E%B5) 기반 브랜치 생성
 
-- **main / develop / feature** 브랜치 구성 (운영 시 긴급 대응 건 hotfix 추가)
+  - **main / develop / feature** 브랜치 구성 (운영 시 긴급 대응 건 hotfix 추가)
 
-- **Feature 브랜치 생성 규칙**: `feat/#(issue-number)/(issue-eng-name)`
-  - _ex. feat/#3/ci-cd-config_
+  - **Feature 브랜치 생성 규칙**: `feat/#(issue-number)/(issue-eng-name)`
+    - _ex. feat/#3/ci-cd-config_
  
 <br />
 
@@ -121,14 +120,8 @@
 
 # 🤝 Pull Request
 
-### PR 제목
-
-- `관련 이슈 제목과 동일하게 설정`합니다.
-
-### 코드 리뷰
-
-- 상대방이 코드 리뷰를 완료해야만 merge가 가능합니다.
-
-### 코드 리뷰 AI
-
-- Gemini
+| 구분 | 관리 방법 |
+| --- | --- |
+| PR 제목 | `관련 이슈 제목과 동일하게 설정`합니다. |
+| 코드 리뷰 | 상대방이 코드 리뷰를 완료해야만 merge가 가능합니다. |
+| 코드 리뷰 AI 도입 | gemini 연동 예정입니다. |
